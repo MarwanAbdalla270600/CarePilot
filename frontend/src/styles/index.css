@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+/* Chevron/arrow icons that must visually mirror in RTL (see AI_CONTEXT.md §7). */
+[dir="rtl"] .icon-mirror-rtl {
+  transform: scaleX(-1);
+}

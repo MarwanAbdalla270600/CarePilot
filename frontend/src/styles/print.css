@@ -1,0 +1,16 @@
+/* Print views render as standalone routes with no AppShell (see AI_CONTEXT.md §7), so this
+ * file only needs to hide the small set of in-page controls (Print/Back buttons) that a
+ * print view's own markup includes. */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  @page {
+    margin: 12mm;
+  }
+
+  body {
+    background: #fff !important;
+  }
+}
